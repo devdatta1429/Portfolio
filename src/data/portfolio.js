@@ -100,7 +100,7 @@ export const SKILL_CATEGORIES = [
       { name: 'Linux', level: 'intermediate', icon: `${DEVICON}/linux/linux-original.svg` },
       { name: 'Antigravity', level: 'advanced', icon: '/icons/antigravity.svg' },
       { name: 'Git', level: 'advanced', icon: `${DEVICON}/git/git-original.svg` },
-      { name: 'GitHub', level: 'advanced', icon: `${DEVICON}/github/github-original.svg` },
+      { name: 'GitHub', level: 'advanced', icon: '/icons/github.svg' },
       { name: 'VS Code', level: 'advanced', icon: `${DEVICON}/vscode/vscode-original.svg` },
     ],
   },
